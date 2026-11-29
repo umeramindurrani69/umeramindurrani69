@@ -1,0 +1,307 @@
+{
+  "runs": [
+    {
+      "timezone": "UTC",
+      "passed": 0,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            20,
+            40
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40\n-   15,\n-   35\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              20,
+              40
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40\n-   30,\n-   70\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        }
+      ]
+    },
+    {
+      "timezone": "Asia/Karachi",
+      "passed": 0,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            20,
+            40
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40\n-   15,\n-   35\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              20,
+              40
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40\n-   30,\n-   70\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        }
+      ]
+    },
+    {
+      "timezone": "America/New_York",
+      "passed": 0,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            20,
+            40,
+            null
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40,\n+   null\n-   10,\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              20,
+              40,
+              0
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   20,\n+   40,\n+   0\n-   10,\n-   50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            30,
+            null
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   30,\n+   null\n-   15,\n-   35\n  ]\n"
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              30,
+              0
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    30,\n+   0\n-   70\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": false,
+          "actual": [
+            10,
+            30,
+            50
+          ],
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n+   50\n-   25,\n-   45\n  ]\n"
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": false,
+          "actual": {
+            "a": [
+              10,
+              30,
+              50
+            ]
+          },
+          "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    10,\n+   30,\n    50,\n-   90\n  ]\n"
+        }
+      ]
+    }
+  ]
+}

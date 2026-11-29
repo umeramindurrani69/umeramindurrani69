@@ -1,0 +1,12 @@
+{
+  "django-19791-0-base.py": "https://raw.githubusercontent.com/django/django/eaaf01c96a44354c5b0a0450ee49c3031848b489/django/template/defaultfilters.py",
+  "django-19791-0-head.py": "https://raw.githubusercontent.com/django/django/916002915af0ee1175278150e8174a8fae11080c/django/template/defaultfilters.py",
+  "dowhy-1881-0-base.py": "https://raw.githubusercontent.com/py-why/dowhy/45de9a90623bae166e32790a6bb5a77827ef91cd/dowhy/gcm/stats.py",
+  "dowhy-1881-0-head.py": "https://raw.githubusercontent.com/py-why/dowhy/117daea76f1b2705b18ff2ee6f478df343c64570/dowhy/gcm/stats.py",
+  "plane-10431-0-base.py": "https://raw.githubusercontent.com/makeplane/plane/723bb178f97b87e80a23df9eed134eb1388d7465/apps/api/plane/bgtasks/export_task.py",
+  "plane-10431-0-head.py": "https://raw.githubusercontent.com/makeplane/plane/f45458f94d31f575af03b620aa224893f0c2b21b/apps/api/plane/bgtasks/export_task.py",
+  "langfuse-17383-0-base.ts": "https://raw.githubusercontent.com/langfuse/langfuse/969a060d200e6a6b9edd133dd1c3d9ff3fbffc99/web/src/utils/fill-time-series-gaps.ts",
+  "langfuse-17383-0-head.ts": "https://raw.githubusercontent.com/langfuse/langfuse/59fb267ae3d5e950e3adb0d19901071d138f2496/web/src/utils/fill-time-series-gaps.ts",
+  "dowhy-general.py": "https://raw.githubusercontent.com/py-why/dowhy/117daea76f1b2705b18ff2ee6f478df343c64570/dowhy/gcm/util/general.py",
+  "dowhy-constant.py": "https://raw.githubusercontent.com/py-why/dowhy/117daea76f1b2705b18ff2ee6f478df343c64570/dowhy/gcm/constant.py"
+}

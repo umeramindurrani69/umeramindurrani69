@@ -1,0 +1,340 @@
+{
+  "runs": [
+    {
+      "timezone": "UTC",
+      "passed": 8,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            15,
+            35
+          ]
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              30,
+              70
+            ],
+            "b": [
+              90,
+              210
+            ]
+          }
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "timezone": "Asia/Karachi",
+      "passed": 8,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            15,
+            35
+          ]
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              30,
+              70
+            ],
+            "b": [
+              90,
+              210
+            ]
+          }
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "timezone": "America/New_York",
+      "passed": 8,
+      "total": 8,
+      "results": [
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "two-month buckets ending May 31 in a leap year",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            15,
+            35
+          ]
+        },
+        {
+          "name": "two-year buckets spanning leap year 2024",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              30,
+              70
+            ],
+            "b": [
+              90,
+              210
+            ]
+          }
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "spring daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "numeric",
+          "passed": true,
+          "actual": [
+            10,
+            25,
+            45
+          ]
+        },
+        {
+          "name": "fall daylight-saving transition",
+          "kind": "categorical",
+          "passed": true,
+          "actual": {
+            "a": [
+              10,
+              50,
+              90
+            ],
+            "b": [
+              30,
+              150,
+              270
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

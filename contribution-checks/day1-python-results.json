@@ -1,0 +1,71 @@
+{
+  "django": {
+    "django_version": "6.1.3",
+    "observations": {
+      "base": {
+        "default": [
+          "oui",
+          "non",
+          "peut-être"
+        ],
+        "one_token": [
+          true,
+          false,
+          null
+        ],
+        "four_tokens": [
+          "yes",
+          "no",
+          "no"
+        ]
+      },
+      "head": {
+        "default": [
+          "oui",
+          "non",
+          "peut-être"
+        ],
+        "one_token": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "four_tokens": [
+          "yes",
+          "no",
+          "no"
+        ]
+      }
+    }
+  },
+  "dowhy": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "exact_small_scale": {
+      "base": 0.3027444431362624,
+      "head": 0.0
+    },
+    "noisy_comparisons": 30,
+    "max_absolute_pvalue_difference": 0.0,
+    "both_perfect": 1.0,
+    "invalid_degrees_of_freedom": "NaN"
+  },
+  "plane": {
+    "boto3": "1.34.96",
+    "botocore": "1.34.162",
+    "signed_regions": {
+      "base": {
+        "ap-southeast-1": "us-east-1",
+        "eu-west-1": "us-east-1",
+        "(unset)": "us-east-1"
+      },
+      "head": {
+        "ap-southeast-1": "ap-southeast-1",
+        "eu-west-1": "eu-west-1",
+        "(unset)": "us-east-1"
+      }
+    },
+    "network_requests": 0
+  }
+}
