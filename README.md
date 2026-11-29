@@ -21,6 +21,18 @@ Based in **Karachi, Pakistan**. Open to collaborators, teams and company contrac
   <img src="workbench.gif" alt="Animated terminal: research, build, secure, deliver. Curiosity in. Better decisions out." width="100%" />
 </p>
 
+## Open-source contributions
+
+My contribution interests span AI agents, observability, Python web engineering, causal inference and project-management tooling.
+
+| Date | Project | Public contribution | Status |
+| --- | --- | --- | --- |
+| 29 Nov 2026 | Browser Use | [Reviewed MCP headless configuration PR #6563](https://github.com/browser-use/browser-use/pull/6563#pullrequestreview-6102824306), with [reproducible configuration checks](contribution-checks/browser-use-pr-6563.py) | Review comment posted; 8 focused tests passed on the reviewed revision. PR authored by another contributor. |
+
+The checks reproduce the missing-headless behavior on the tested main revision and pass against the proposed fix. They cover configuration handling only; browser launch and MCP transport were not tested. Validation was AI-assisted.
+
+**Projects I am focusing on:** [PostHog](https://github.com/PostHog/posthog) · [Browser Use](https://github.com/browser-use/browser-use) · [Langfuse](https://github.com/langfuse/langfuse) · [Django](https://github.com/django/django) · [DoWhy](https://github.com/py-why/dowhy) · [Plane](https://github.com/makeplane/plane).
+
 ## The workbench
 
 ### Linux, delivery & infrastructure
