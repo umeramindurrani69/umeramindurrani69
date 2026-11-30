@@ -1,0 +1,5 @@
+{
+  "browser-6561-base.py": "https://raw.githubusercontent.com/browser-use/browser-use/456ff150afb8fd09fc32db1a0d4d64bd85c505cd/browser_use/telemetry/service.py",
+  "browser-6561-head.py": "https://raw.githubusercontent.com/browser-use/browser-use/ec77a742a0f1e1d88773f3ddac051b848b608cd6/browser_use/telemetry/service.py",
+  "django-19791-head.py": "https://raw.githubusercontent.com/django/django/916002915af0ee1175278150e8174a8fae11080c/django/template/defaultfilters.py"
+}

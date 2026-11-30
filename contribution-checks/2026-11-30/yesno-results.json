@@ -1,0 +1,96 @@
+{
+  "current": [
+    {
+      "scenario": "valid localized default",
+      "actual": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "passed": false
+    },
+    {
+      "scenario": "malformed default translation",
+      "actual": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "malformed translation and explicit argument",
+      "actual": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "explicit two-value mapping",
+      "actual": [
+        "on",
+        "off",
+        "off"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "explicit three-value mapping",
+      "actual": [
+        "on",
+        "off",
+        "unknown"
+      ],
+      "passed": true
+    }
+  ],
+  "suggested": [
+    {
+      "scenario": "valid localized default",
+      "actual": [
+        "oui",
+        "non",
+        "peut-être"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "malformed default translation",
+      "actual": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "malformed translation and explicit argument",
+      "actual": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "explicit two-value mapping",
+      "actual": [
+        "on",
+        "off",
+        "off"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "explicit three-value mapping",
+      "actual": [
+        "on",
+        "off",
+        "unknown"
+      ],
+      "passed": true
+    }
+  ]
+}

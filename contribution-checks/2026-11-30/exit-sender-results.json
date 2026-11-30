@@ -1,0 +1,90 @@
+{
+  "base": [
+    {
+      "scenario": "success",
+      "passed": false,
+      "files": [
+        "event.3.sending"
+      ],
+      "readers_closed": false,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "send_error",
+      "passed": false,
+      "files": [
+        "event.3.sending"
+      ],
+      "readers_closed": false,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "send_error_once",
+      "passed": false,
+      "files": [
+        "event.3.sending"
+      ],
+      "readers_closed": false,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "read_error",
+      "passed": false,
+      "files": [
+        "event.3.sending"
+      ],
+      "readers_closed": false,
+      "http_attempts": 0
+    },
+    {
+      "scenario": "read_error_once",
+      "passed": false,
+      "files": [
+        "event.3.sending"
+      ],
+      "readers_closed": false,
+      "http_attempts": 0
+    }
+  ],
+  "head": [
+    {
+      "scenario": "success",
+      "passed": true,
+      "files": [],
+      "readers_closed": true,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "send_error",
+      "passed": true,
+      "files": [
+        "event.gz"
+      ],
+      "readers_closed": true,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "send_error_once",
+      "passed": true,
+      "files": [],
+      "readers_closed": true,
+      "http_attempts": 1
+    },
+    {
+      "scenario": "read_error",
+      "passed": true,
+      "files": [
+        "event.gz"
+      ],
+      "readers_closed": true,
+      "http_attempts": 0
+    },
+    {
+      "scenario": "read_error_once",
+      "passed": true,
+      "files": [],
+      "readers_closed": true,
+      "http_attempts": 0
+    }
+  ]
+}
